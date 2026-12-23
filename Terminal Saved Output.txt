@@ -1,0 +1,129 @@
+Last login: Sat Dec  5 19:46:17 on ttys000
+aashima@Aashimas-MacBook-Air ~ % cd /Users/aashima/Desktop/Fullstack
+aashima@Aashimas-MacBook-Air Fullstack % ls
+Tutorial	Workshop	Workshop2
+aashima@Aashimas-MacBook-Air Fullstack % rm -rf Fullstack-Workshop
+aashima@Aashimas-MacBook-Air Fullstack % mv Workshop2 Workshop/Workshop2
+aashima@Aashimas-MacBook-Air Fullstack % ls Workshop
+Workshop1	Workshop2
+aashima@Aashimas-MacBook-Air Fullstack % git switch main
+M	.DS_Store
+M	Tutorial/.DS_Store
+M	Tutorial/week2/index.php
+M	Workshop/.DS_Store
+M	Workshop/Workshop1/.DS_Store
+Switched to branch 'main'
+aashima@Aashimas-MacBook-Air Fullstack % git switch -c week2
+Switched to a new branch 'week2'
+aashima@Aashimas-MacBook-Air Fullstack % echo ".DS_Store" > .gitignore
+aashima@Aashimas-MacBook-Air Fullstack % git add .
+error: 'Workshop/Workshop2/' does not have a commit checked out
+error: unable to index file 'Workshop/Workshop2/'
+fatal: adding files failed
+aashima@Aashimas-MacBook-Air Fullstack % cd /Users/aashima/Desktop/Fullstack
+aashima@Aashimas-MacBook-Air Fullstack % ls -la Workshop/Workshop2
+total 56
+drwxr-xr-x   8 aashima  staff    256  5 Dec 19:00 .
+drwxr-xr-x   5 aashima  staff    160  5 Dec 19:52 ..
+-rw-r--r--@  1 aashima  staff  10244  5 Dec 19:38 .DS_Store
+drwxr-xr-x  11 aashima  staff    352  3 Dec 14:25 .git
+-rw-r--r--@  1 aashima  staff   1116  5 Dec 19:43 function.php
+-rw-r--r--@  1 aashima  staff   3245  5 Dec 19:44 index.php
+drwxr-xr-x@  8 aashima  staff    256  5 Dec 19:31 Photos
+-rw-r--r--@  1 aashima  staff   4264  5 Dec 19:45 style.css
+aashima@Aashimas-MacBook-Air Fullstack % rm -rf Workshop/Workshop2/.git
+aashima@Aashimas-MacBook-Air Fullstack % git rm --cached Workshop/Workshop2 2>/dev/null
+aashima@Aashimas-MacBook-Air Fullstack % git add .
+aashima@Aashimas-MacBook-Air Fullstack % git status
+On branch week2
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	modified:   .DS_Store
+	new file:   .gitignore
+	modified:   Tutorial/.DS_Store
+	modified:   Tutorial/week2/index.php
+	modified:   Workshop/.DS_Store
+	modified:   Workshop/Workshop1/.DS_Store
+	new file:   Workshop/Workshop2/Photos/Pufino - Fantasy (freetouse.com).mp3
+	new file:   Workshop/Workshop2/Photos/ShortLesson.jpeg
+	new file:   Workshop/Workshop2/Photos/freeAccess.jpeg
+	new file:   Workshop/Workshop2/Photos/practice.jpeg
+	new file:   Workshop/Workshop2/Photos/video.mp4
+	new file:   Workshop/Workshop2/function.php
+	new file:   Workshop/Workshop2/index.php
+	new file:   Workshop/Workshop2/style.css
+
+aashima@Aashimas-MacBook-Air Fullstack % git rm --cached -r --ignore-unmatch .DS_Store Tutorial/.DS_Store Workshop/.DS_Store Workshop/Workshop1/.DS_Store
+rm '.DS_Store'
+rm 'Tutorial/.DS_Store'
+rm 'Workshop/.DS_Store'
+rm 'Workshop/Workshop1/.DS_Store'
+aashima@Aashimas-MacBook-Air Fullstack % git restore --staged Tutorial/week2/index.php
+aashima@Aashimas-MacBook-Air Fullstack % git branch
+  main
+  week1
+* week2
+aashima@Aashimas-MacBook-Air Fullstack % git commit -m "Week 2 workshop contents"
+[week2 47f49a1] Week 2 workshop contents
+ 13 files changed, 359 insertions(+)
+ delete mode 100644 .DS_Store
+ create mode 100644 .gitignore
+ delete mode 100644 Tutorial/.DS_Store
+ delete mode 100644 Workshop/.DS_Store
+ delete mode 100644 Workshop/Workshop1/.DS_Store
+ create mode 100644 Workshop/Workshop2/Photos/Pufino - Fantasy (freetouse.com).mp3
+ create mode 100644 Workshop/Workshop2/Photos/ShortLesson.jpeg
+ create mode 100644 Workshop/Workshop2/Photos/freeAccess.jpeg
+ create mode 100644 Workshop/Workshop2/Photos/practice.jpeg
+ create mode 100644 Workshop/Workshop2/Photos/video.mp4
+ create mode 100644 Workshop/Workshop2/function.php
+ create mode 100644 Workshop/Workshop2/index.php
+ create mode 100644 Workshop/Workshop2/style.css
+aashima@Aashimas-MacBook-Air Fullstack % git push -u origin week2
+Enumerating objects: 43, done.
+Counting objects: 100% (43/43), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (38/38), done.
+Writing objects: 100% (43/43), 43.35 MiB | 2.52 MiB/s, done.
+Total 43 (delta 13), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (13/13), done.
+remote: 
+remote: Create a pull request for 'week2' on GitHub by visiting:
+remote:      https://github.com/AashimaOli/Fullstack-Workshop/pull/new/week2
+remote: 
+To https://github.com/AashimaOli/Fullstack-Workshop.git
+ * [new branch]      week2 -> week2
+branch 'week2' set up to track 'origin/week2'.
+aashima@Aashimas-MacBook-Air Fullstack % cd /Users/aashima/Desktop/Fullstack
+aashima@Aashimas-MacBook-Air Fullstack % git branch -a
+
+  main
+  week1
+* week2
+  remotes/origin/week1
+  remotes/origin/week2
+aashima@Aashimas-MacBook-Air Fullstack % git log origin/week2 --oneline -3
+47f49a1 (HEAD -> week2, origin/week2) Week 2 workshop contents
+2a91b33 (origin/week1, week1, main) Week 1 contents
+d58fdff done
+aashima@Aashimas-MacBook-Air Fullstack % git add .
+aashima@Aashimas-MacBook-Air Fullstack % git commit -m "Remove announcements section"
+[week2 eb71697] Remove announcements section
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+aashima@Aashimas-MacBook-Air Fullstack % git push
+Enumerating objects: 9, done.
+Counting objects: 100% (9/9), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (5/5), 509 bytes | 509.00 KiB/s, done.
+Total 5 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+To https://github.com/AashimaOli/Fullstack-Workshop.git
+   47f49a1..eb71697  week2 -> week2
+aashima@Aashimas-MacBook-Air Fullstack % cd /Users/aashima/Desktop/Fullstack/Workshop/Workshop2
+aashima@Aashimas-MacBook-Air Workshop2 % ls
+function.php	index.php	Photos		style.css
+aashima@Aashimas-MacBook-Air Workshop2 % ssh -p 50222 np03cs4a250009@fullstack.heraldcollege.edu.np "mkdir -p ~/workshops/week2"
+np03cs4a250009@fullstack.heraldcollege.edu.np's password: 
+Connection closed by 103.41.173.236 port 50222
+aashima@Aashimas-MacBook-Air Workshop2 % 
