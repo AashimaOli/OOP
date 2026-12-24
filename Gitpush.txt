@@ -1,0 +1,171 @@
+Last login: Sun Nov 29 08:21:16 on ttys002
+aashima@Aashimas-MacBook-Air Workshop1 % git remote add origin https://github.com/AashimaOli/Fullstack-Workshop.git
+git branch -M main
+git push -u origin main
+error: remote origin already exists.
+Username for 'https://github.com': AashimaOli
+Password for 'https://AashimaOli@github.com': 
+remote: Invalid username or token. Password authentication is not supported for Git operations.
+fatal: Authentication failed for 'https://github.com/AashimaOli/Fullstack-Workshop.git/'
+aashima@Aashimas-MacBook-Air Workshop1 % ls
+index.html	Photos		README.md	style.css
+aashima@Aashimas-MacBook-Air Workshop1 % scp -P 50222 -r . np03cs4a250009@fullstack.heraldcollege.edu.np:~/workshops/week1/
+np03cs4a250009@fullstack.heraldcollege.edu.np's password: 
+index.html                                    100% 3424   363.3KB/s   00:00    
+.DS_Store                                     100% 8196   960.2KB/s   00:00    
+README.md                                     100%   21     1.0KB/s   00:00    
+style.css                                     100% 3953   263.4KB/s   00:00    
+config                                        100%  260    30.5KB/s   00:00    
+scp: dest open "/srv/students/np03cs4a250009/workshops/week1/.git/objects/0d/ab37b4304638355262a47aa7ac17733505493b": Permission denied
+scp: upload "./.git/objects/0d/ab37b4304638355262a47aa7ac17733505493b" to "/srv/students/np03cs4a250009/workshops/week1/.git/objects/0d/ab37b4304638355262a47aa7ac17733505493b" failed
+scp: dest open "/srv/students/np03cs4a250009/workshops/week1/.git/objects/59/686591beeae3c6250cc510810cdea401de34d5": Permission denied
+scp: upload "./.git/objects/59/686591beeae3c6250cc510810cdea401de34d5" to "/srv/students/np03cs4a250009/workshops/week1/.git/objects/59/686591beeae3c6250cc510810cdea401de34d5" failed
+scp: dest open "/srv/students/np03cs4a250009/workshops/week1/.git/objects/3e/e934b23e03bfa152231896d4632ca97ca2271f": Permission denied
+
+
+scp: upload "./.git/objects/3e/e934b23e03bfa152231896d4632ca97ca2271f" to "/srv/students/np03cs4a250009/workshops/week1/.git/objects/3e/e934b23e03bfa152231896d4632ca97ca2271f" failed
+scp: dest open "/srv/students/np03cs4a250009/workshops/week1/.git/objects/9b/1b07d5789605866d984c52b30c053fec58642a": Permission denied
+scp: upload "./.git/objects/9b/1b07d5789605866d984c52b30c053fec58642a" to "/srv/students/np03cs4a250009/workshops/week1/.git/objects/9b/1b07d5789605866d984c52b30c053fec58642a" failed
+scp: dest open "/srv/students/np03cs4a250009/workshops/week1/.git/objects/5f/0222683dac16f5195f515c47e5f98202020805": Permission denied
+scp: upload "./.git/objects/5f/0222683dac16f5195f515c47e5f98202020805" to "/srv/students/np03cs4a250009/workshops/week1/.git/objects/5f/0222683dac16f5195f515c47e5f98202020805" failed
+scp: dest open "/srv/students/np03cs4a250009/workshops/week1/.git/objects/a3/7db4fdf2f840a33c4f2e3c466d73f94fcfdcc9": Permission denied
+scp: upload "./.git/objects/a3/7db4fdf2f840a33c4f2e3c466d73f94fcfdcc9" to "/srv/students/np03cs4a250009/workshops/week1/.git/objects/a3/7db4fdf2f840a33c4f2e3c466d73f94fcfdcc9" failed
+scp: dest open "/srv/students/np03cs4a250009/workshops/week1/.git/objects/bb/7f9e10b9aff9bc1d6fb0614a33777f613cf32e": Permission denied
+scp: upload "./.git/objects/bb/7f9e10b9aff9bc1d6fb0614a33777f613cf32e" to "/srv/students/np03cs4a250009/workshops/week1/.git/objects/bb/7f9e10b9aff9bc1d6fb0614a33777f613cf32e" failed
+scp: dest open "/srv/students/np03cs4a250009/workshops/week1/.git/objects/ed/e0db0a21e055f74355b079c7e47723c607368d": Permission denied
+scp: upload "./.git/objects/ed/e0db0a21e055f74355b079c7e47723c607368d" to "/srv/students/np03cs4a250009/workshops/week1/.git/objects/ed/e0db0a21e055f74355b079c7e47723c607368d" failed
+scp: dest open "/srv/students/np03cs4a250009/workshops/week1/.git/objects/18/a3089f97d44a3d25753406fac62fa71ecbed17": Permission denied
+scp: upload "./.git/objects/18/a3089f97d44a3d25753406fac62fa71ecbed17" to "/srv/students/np03cs4a250009/workshops/week1/.git/objects/18/a3089f97d44a3d25753406fac62fa71ecbed17" failed
+scp: dest open "/srv/students/np03cs4a250009/workshops/week1/.git/objects/29/43758c28d24ce1ead7cfdf3c60d48b0394553a": Permission denied
+scp: upload "./.git/objects/29/43758c28d24ce1ead7cfdf3c60d48b0394553a" to "/srv/students/np03cs4a250009/workshops/week1/.git/objects/29/43758c28d24ce1ead7cfdf3c60d48b0394553a" failed
+scp: dest open "/srv/students/np03cs4a250009/workshops/week1/.git/objects/7c/6788dda1e0346993ac6c45a7b5e55e022bea0d": Permission denied
+scp: upload "./.git/objects/7c/6788dda1e0346993ac6c45a7b5e55e022bea0d" to "/srv/students/np03cs4a250009/workshops/week1/.git/objects/7c/6788dda1e0346993ac6c45a7b5e55e022bea0d" failed
+scp: dest open "/srv/students/np03cs4a250009/workshops/week1/.git/objects/8f/0844e755492aabcdf522999c0a2d192b4c3bb1": Permission denied
+scp: upload "./.git/objects/8f/0844e755492aabcdf522999c0a2d192b4c3bb1" to "/srv/students/np03cs4a250009/workshops/week1/.git/objects/8f/0844e755492aabcdf522999c0a2d192b4c3bb1" failed
+scp: dest open "/srv/students/np03cs4a250009/workshops/week1/.git/objects/8f/75a86fb0252974b611459f049b3539f247a4c4": Permission denied
+scp: upload "./.git/objects/8f/75a86fb0252974b611459f049b3539f247a4c4" to "/srv/students/np03cs4a250009/workshops/week1/.git/objects/8f/75a86fb0252974b611459f049b3539f247a4c4" failed
+scp: dest open "/srv/students/np03cs4a250009/workshops/week1/.git/objects/4c/ac635e50726dd844f850c085aefdca833e2c8a": Permission denied
+scp: upload "./.git/objects/4c/ac635e50726dd844f850c085aefdca833e2c8a" to "/srv/students/np03cs4a250009/workshops/week1/.git/objects/4c/ac635e50726dd844f850c085aefdca833e2c8a" failed
+scp: dest open "/srv/students/np03cs4a250009/workshops/week1/.git/objects/4c/637e88714a44bfe660e2a82f6a93b2ff51bf62": Permission denied
+scp: upload "./.git/objects/4c/637e88714a44bfe660e2a82f6a93b2ff51bf62" to "/srv/students/np03cs4a250009/workshops/week1/.git/objects/4c/637e88714a44bfe660e2a82f6a93b2ff51bf62" failed
+scp: dest open "/srv/students/np03cs4a250009/workshops/week1/.git/objects/96/946ed1f127fe0108a44321aa288414bde3bc4b": Permission denied
+scp: upload "./.git/objects/96/946ed1f127fe0108a44321aa288414bde3bc4b" to "/srv/students/np03cs4a250009/workshops/week1/.git/objects/96/946ed1f127fe0108a44321aa288414bde3bc4b" failed
+scp: dest open "/srv/students/np03cs4a250009/workshops/week1/.git/objects/08/b02b0f9ed9cba6c2d3b08a73c8e314dcba2398": Permission denied
+scp: upload "./.git/objects/08/b02b0f9ed9cba6c2d3b08a73c8e314dcba2398" to "/srv/students/np03cs4a250009/workshops/week1/.git/objects/08/b02b0f9ed9cba6c2d3b08a73c8e314dcba2398" failed
+scp: dest open "/srv/students/np03cs4a250009/workshops/week1/.git/objects/39/de2a58c4962c7f0b438466d1498ada9754a992": Permission denied
+scp: upload "./.git/objects/39/de2a58c4962c7f0b438466d1498ada9754a992" to "/srv/students/np03cs4a250009/workshops/week1/.git/objects/39/de2a58c4962c7f0b438466d1498ada9754a992" failed
+scp: dest open "/srv/students/np03cs4a250009/workshops/week1/.git/objects/97/2420945b1ccccfa749f4787e9f90709ae6c3f6": Permission denied
+scp: upload "./.git/objects/97/2420945b1ccccfa749f4787e9f90709ae6c3f6" to "/srv/students/np03cs4a250009/workshops/week1/.git/objects/97/2420945b1ccccfa749f4787e9f90709ae6c3f6" failed
+scp: dest open "/srv/students/np03cs4a250009/workshops/week1/.git/objects/b6/77e817ccdb47f883391cecdec9d60d9cbe3a52": Permission denied
+scp: upload "./.git/objects/b6/77e817ccdb47f883391cecdec9d60d9cbe3a52" to "/srv/students/np03cs4a250009/workshops/week1/.git/objects/b6/77e817ccdb47f883391cecdec9d60d9cbe3a52" failed
+scp: dest open "/srv/students/np03cs4a250009/workshops/week1/.git/objects/a9/7ccc501647aab73819c3a3bb8f217bd5a548f4": Permission denied
+scp: upload "./.git/objects/a9/7ccc501647aab73819c3a3bb8f217bd5a548f4" to "/srv/students/np03cs4a250009/workshops/week1/.git/objects/a9/7ccc501647aab73819c3a3bb8f217bd5a548f4" failed
+scp: dest open "/srv/students/np03cs4a250009/workshops/week1/.git/objects/de/e80ddffccee6835732495ffd9423718c183b0c": Permission denied
+scp: upload "./.git/objects/de/e80ddffccee6835732495ffd9423718c183b0c" to "/srv/students/np03cs4a250009/workshops/week1/.git/objects/de/e80ddffccee6835732495ffd9423718c183b0c" failed
+scp: dest open "/srv/students/np03cs4a250009/workshops/week1/.git/objects/2c/54bd9626bcac62b2d8f377a10ee91036683d02": Permission denied
+scp: upload "./.git/objects/2c/54bd9626bcac62b2d8f377a10ee91036683d02" to "/srv/students/np03cs4a250009/workshops/week1/.git/objects/2c/54bd9626bcac62b2d8f377a10ee91036683d02" failed
+scp: dest open "/srv/students/np03cs4a250009/workshops/week1/.git/objects/79/8c0a6a7d155b4ca0317aa02c892237f5d818a2": Permission denied
+scp: upload "./.git/objects/79/8c0a6a7d155b4ca0317aa02c892237f5d818a2" to "/srv/students/np03cs4a250009/workshops/week1/.git/objects/79/8c0a6a7d155b4ca0317aa02c892237f5d818a2" failed
+scp: dest open "/srv/students/np03cs4a250009/workshops/week1/.git/objects/15/f4b00a0d4e5ebdb3ba44d256e954ec9d4c34e5": Permission denied
+scp: upload "./.git/objects/15/f4b00a0d4e5ebdb3ba44d256e954ec9d4c34e5" to "/srv/students/np03cs4a250009/workshops/week1/.git/objects/15/f4b00a0d4e5ebdb3ba44d256e954ec9d4c34e5" failed
+scp: dest open "/srv/students/np03cs4a250009/workshops/week1/.git/objects/49/408b8fd5c202786df95571b16bb3013f8ec292": Permission denied
+scp: upload "./.git/objects/49/408b8fd5c202786df95571b16bb3013f8ec292" to "/srv/students/np03cs4a250009/workshops/week1/.git/objects/49/408b8fd5c202786df95571b16bb3013f8ec292" failed
+HEAD                                          100%   21     2.3KB/s   00:00    
+exclude                                       100%  240    32.6KB/s   00:00    
+HEAD                                          100% 1960   377.2KB/s   00:00    
+main                                          100% 1164   141.4KB/s   00:00    
+description                                   100%   73     8.8KB/s   00:00    
+commit-msg.sample                             100% 1972   297.4KB/s   00:00    
+pre-rebase.sample                             100% 4898   611.7KB/s   00:00    
+sendemail-validate.sample                     100% 2308    78.5KB/s   00:00    
+pre-commit.sample                             100% 1649   135.5KB/s   00:00    
+applypatch-msg.sample                         100%  478    59.3KB/s   00:00    
+fsmonitor-watchman.sample                     100% 4611   597.6KB/s   00:00    
+pre-receive.sample                            100%  544    53.3KB/s   00:00    
+prepare-commit-msg.sample                     100% 1492   174.8KB/s   00:00    
+post-update.sample                            100%  189    23.7KB/s   00:00    
+pre-merge-commit.sample                       100%  416    50.1KB/s   00:00    
+pre-applypatch.sample                         100%  424    53.9KB/s   00:00    
+pre-push.sample                               100% 1374   149.7KB/s   00:00    
+update.sample                                 100% 3650   472.9KB/s   00:00    
+push-to-checkout.sample                       100% 2783   426.3KB/s   00:00    
+0                                             100%   41     4.4KB/s   00:00    
+0                                             100%   41     4.4KB/s   00:00    
+0                                             100%   41     4.1KB/s   00:00    
+main                                          100%   41     5.0KB/s   00:00    
+index                                         100%  977    88.7KB/s   00:00    
+COMMIT_EDITMSG                                100%   33     4.8KB/s   00:00    
+FETCH_HEAD                                    100%    0     0.0KB/s   00:00    
+index.html                                    100% 3365   441.9KB/s   00:00    
+style.css                                     100% 3984   588.4KB/s   00:00    
+Pufino - Fantasy (freetouse.com).mp3          100% 5133KB  19.5MB/s   00:00    
+.DS_Store                                     100% 6148   703.1KB/s   00:00    
+practice.jpeg                                 100%   68KB   2.5MB/s   00:00    
+freeAccess.jpeg                               100%  110KB   5.6MB/s   00:00    
+BUS.jpeg                                      100%   15KB 821.5KB/s   00:00    
+ShortLesson.jpeg                              100%  135KB   9.4MB/s   00:00    
+scp: failed to upload directory . to ~/workshops/week1/
+aashima@Aashimas-MacBook-Air Workshop1 % cd ../
+aashima@Aashimas-MacBook-Air Workshop % ls
+Workshop1
+aashima@Aashimas-MacBook-Air Workshop % cd ../
+aashima@Aashimas-MacBook-Air Fullstack % ls
+Tutorial	Workshop
+aashima@Aashimas-MacBook-Air Fullstack % git init
+Reinitialized existing Git repository in /Users/aashima/Desktop/Fullstack/.git/
+aashima@Aashimas-MacBook-Air Fullstack % git add .
+aashima@Aashimas-MacBook-Air Fullstack % git status
+On branch main
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	new file:   .DS_Store
+	new file:   Tutorial/.DS_Store
+	new file:   Tutorial/week2/.DS_Store
+	new file:   Tutorial/week2/index.php
+	new file:   Workshop/.DS_Store
+	new file:   Workshop/Workshop1/Photos/.DS_Store
+	new file:   Workshop/Workshop1/Photos/Pufino - Fantasy (freetouse.com).mp3
+	new file:   Workshop/Workshop1/README.md
+	modified:   Workshop/Workshop1/index.html
+	modified:   Workshop/Workshop1/style.css
+
+aashima@Aashimas-MacBook-Air Fullstack % git commit -m "Week 1 contents"
+[main 2a91b33] Week 1 contents
+ 10 files changed, 146 insertions(+), 17 deletions(-)
+ create mode 100644 .DS_Store
+ create mode 100644 Tutorial/.DS_Store
+ create mode 100644 Tutorial/week2/.DS_Store
+ create mode 100644 Tutorial/week2/index.php
+ create mode 100644 Workshop/.DS_Store
+ create mode 100644 Workshop/Workshop1/Photos/.DS_Store
+ create mode 100644 Workshop/Workshop1/Photos/Pufino - Fantasy (freetouse.com).mp3
+ create mode 100644 Workshop/Workshop1/README.md
+aashima@Aashimas-MacBook-Air Fullstack % git git remote add origin https://github.com/AashimaOli/Fullstack-Workshop.git
+git: 'git' is not a git command. See 'git --help'.
+
+The most similar command is
+	init
+aashima@Aashimas-MacBook-Air Fullstack % git remote add origin https://github.com/AashimaOli/Fullstack-Workshop.git
+aashima@Aashimas-MacBook-Air Fullstack % git branch week1
+aashima@Aashimas-MacBook-Air Fullstack % git switch week1
+Switched to branch 'week1'
+aashima@Aashimas-MacBook-Air Fullstack % git push -u origin week1
+Username for 'https://github.com': AashimaOli
+Password for 'https://AashimaOli@github.com': 
+remote: Invalid username or token. Password authentication is not supported for Git operations.
+fatal: Authentication failed for 'https://github.com/AashimaOli/Fullstack-Workshop.git/'
+aashima@Aashimas-MacBook-Air Fullstack % git push -u origin week1
+Username for 'https://github.com': AashimaOli
+Password for 'https://AashimaOli@github.com': 
+Enumerating objects: 31, done.
+Counting objects: 100% (31/31), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (28/28), done.
+Writing objects: 100% (31/31), 5.32 MiB | 3.66 MiB/s, done.
+Total 31 (delta 9), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (9/9), done.
+To https://github.com/AashimaOli/Fullstack-Workshop.git
+ * [new branch]      week1 -> week1
+branch 'week1' set up to track 'origin/week1'.
+aashima@Aashimas-MacBook-Air Fullstack % git clone https://github.com/AashimaOli/Fullstack-Workshop.git
+cd Fullstack-Workshop
